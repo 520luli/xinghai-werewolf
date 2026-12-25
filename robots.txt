@@ -1,0 +1,4 @@
+robots.txt —— 本游戏禁止任何搜索引擎/爬虫抓取
+User-agent: *
+Disallow: /
+Allow: /robots.txt

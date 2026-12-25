@@ -1,0 +1,11 @@
+# Render 免费/付费 Web Service 一键配置（New → Blueprint → 指向含本文件的仓库）
+services:
+  - type: web
+    name: starwolf
+    runtime: node
+    plan: free
+    buildCommand: "echo no-build-needed"
+    startCommand: "node server.js"
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
